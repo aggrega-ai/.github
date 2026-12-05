@@ -71,5 +71,5 @@ assistant: `aggrega mcp` gives an assistant Aggrega's tools — scaffold, valida
 
 ## Open source
 
-The Aggrega compiler is open source under Apache-2.0, and stays that way: there will be no closed edition of the
-compiler, no open-core. All the features of the compiler will be available in the open source version.
+The Aggrega compiler is open source under Apache-2.0, and stays that way: the whole compiler, every feature, today
+and in every future release.
